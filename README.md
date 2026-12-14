@@ -1,5 +1,3 @@
-
-<!DOCTYPE html>
 <html lang="ja">
 <head><link rel="icon" href="planner-icon.png">
 <link rel="apple-touch-icon" href="planner-icon.png">
