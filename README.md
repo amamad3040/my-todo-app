@@ -1,7 +1,8 @@
 
 <!DOCTYPE html>
 <html lang="ja">
-<head>
+<head><link rel="icon" href="IMG_0466.jpeg">
+<link rel="apple-touch-icon" href="IMG_0466.jpeg">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fff9c9">
