@@ -6,7 +6,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fff9c9">
-<title>My Daily Planner</title>
+<title>plan</title>
 
 <style>
 * {
@@ -256,7 +256,7 @@ button:active {
 </header>
 
 <section class="panel">
-  <h2>✎ 今日の予定を追加</h2>
+  <h2>予定を追加</h2>
 
   <div class="inputs">
     <input type="date" id="date">
@@ -338,7 +338,7 @@ function render() {
   list.innerHTML = "";
 
   if (tasks.length === 0) {
-    list.innerHTML = '<div class="empty">まだ予定はありません ♡</div>';
+    list.innerHTML = '<div class="empty">まだ予定はありません</div>';
     return;
   }
 
