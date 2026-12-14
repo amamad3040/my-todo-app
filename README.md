@@ -1,8 +1,8 @@
 
 <!DOCTYPE html>
 <html lang="ja">
-<head><link rel="icon" href="IMG_0466.jpeg">
-<link rel="apple-touch-icon" href="IMG_0466.jpeg">
+<head><link rel="icon" href="planner-icon.png">
+<link rel="apple-touch-icon" href="planner-icon.png">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fff9c9">
@@ -251,8 +251,8 @@ button:active {
 <div class="container">
 
 <header>
-  <h1>My Daily Planner</h1>
-  <p>MAKE EVERY DAY SPECIAL ♡</p>
+  <h1>Daily Plan</h1>
+  
 </header>
 
 <section class="panel">
@@ -269,12 +269,12 @@ button:active {
 </section>
 
 <section class="panel">
-  <h2>♡ My Schedule</h2>
+  <h2>Schedule</h2>
   <div id="list"></div>
 </section>
 
 <section class="panel">
-  <h2>✿ 背景をカスタマイズ</h2>
+  <h2>背景をカスタマイズ</h2>
 
   <div class="tools">
     <button id="chooseBg">画像を選ぶ</button>
@@ -289,7 +289,7 @@ button:active {
 </section>
 
 <section class="panel">
-  <h2>♡ リマインダー通知</h2>
+  <h2>リマインダー通知</h2>
   <button id="notify">通知を許可する</button>
   <p class="notice">
     通知を許可すると、予定の時間にお知らせするよ。
