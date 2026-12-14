@@ -1,5 +1,4 @@
-<html lang="ja">
-<head><link rel="icon" href="planner-icon.png">
+<html lang="ja"><head><link rel="icon" href="planner-icon.png">
 <link rel="apple-touch-icon" href="planner-icon.png">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
